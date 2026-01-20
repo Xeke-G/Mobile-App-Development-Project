@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "848431554877",
+    "project_id": "mt-assignment-2-9b04d",
+    "storage_bucket": "mt-assignment-2-9b04d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:848431554877:android:760995d18fc76dabb3a554",
+        "android_client_info": {
+          "package_name": "com.example.mtassignment12"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "848431554877-qdvcshai9d4ns8nl2ckbpabhk1d9rs5m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMkECrgycycrEGtbu59UzmKKpgbz9QlIs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "848431554877-qdvcshai9d4ns8nl2ckbpabhk1d9rs5m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
